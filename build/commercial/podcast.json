@@ -1,0 +1,149 @@
+{
+  "show": "Working the Commercial Contract",
+  "topic": "reading a master services agreement and related commercial contracts, negotiating, pricing and running each obligation",
+  "album": "Working the Commercial Contract",
+  "feed_description": "A commercial lawyer and a buyer read and negotiate agreements from first principles.",
+  "guid_prefix": "working-commercial-contract",
+  "listener": "An experienced commercial decision maker new to law. Define technical legal vocabulary naturally.",
+  "hosts": {
+    "Ruth": {
+      "voice": "Kore",
+      "role": "commercial lawyer, precise and interested in what an edit actually changes"
+    },
+    "Gus": {
+      "voice": "Charon",
+      "role": "buyer and contract owner, responsible for acceptance, payment and operations"
+    }
+  },
+  "release_date": "2026-11-29",
+  "pace": "brisk, clear, conversational",
+  "words": "2,800 to 3,000",
+  "extra_rules": "Use only the original fictional situations and numbers in the supplied course text; signal fiction. Never present illustrative outcomes as actual deals, market standards or legal rules. Speak to a general commercial reader without software metaphors. If speaking about law, limit it to the jurisdiction and qualifications in the text.",
+  "episodes": [
+    {
+      "num": "01",
+      "title": "Read your first agreement",
+      "sources": [
+        "m01"
+      ]
+    },
+    {
+      "num": "02",
+      "title": "Assemble the deal",
+      "sources": [
+        "m02"
+      ]
+    },
+    {
+      "num": "03",
+      "title": "Specify the work",
+      "sources": [
+        "m03"
+      ]
+    },
+    {
+      "num": "04",
+      "title": "Follow the money",
+      "sources": [
+        "m04"
+      ]
+    },
+    {
+      "num": "05",
+      "title": "Keep the service running",
+      "sources": [
+        "m05"
+      ]
+    },
+    {
+      "num": "06",
+      "title": "Share information and rights",
+      "sources": [
+        "m06"
+      ]
+    },
+    {
+      "num": "07",
+      "title": "Read the claim",
+      "sources": [
+        "m07"
+      ]
+    },
+    {
+      "num": "08",
+      "title": "End or transfer the deal",
+      "sources": [
+        "m08"
+      ]
+    },
+    {
+      "num": "09",
+      "title": "Buy, move and store goods",
+      "sources": [
+        "m09"
+      ]
+    },
+    {
+      "num": "10",
+      "title": "Trade through another business",
+      "sources": [
+        "m10"
+      ]
+    },
+    {
+      "num": "11",
+      "title": "Secure premises and people",
+      "sources": [
+        "m11"
+      ]
+    },
+    {
+      "num": "12",
+      "title": "Handle money for others",
+      "sources": [
+        "m12"
+      ]
+    },
+    {
+      "num": "13",
+      "title": "Buy technology and data services",
+      "sources": [
+        "m13"
+      ]
+    },
+    {
+      "num": "14",
+      "title": "Change the signed position",
+      "sources": [
+        "m14"
+      ]
+    },
+    {
+      "num": "15",
+      "title": "Predict the landing",
+      "sources": [
+        "m15"
+      ]
+    },
+    {
+      "num": "16",
+      "title": "Make and run the decision",
+      "sources": [
+        "m16"
+      ]
+    },
+    {
+      "num": "17",
+      "title": "At the decision meeting",
+      "lesson": "#/lab/desk",
+      "sources": [
+        {
+          "file": "labs.js",
+          "from": "const MANDATES",
+          "to": "LAB.desk",
+          "label": "Three fictional mandates, prices and model decisions"
+        }
+      ]
+    }
+  ]
+}

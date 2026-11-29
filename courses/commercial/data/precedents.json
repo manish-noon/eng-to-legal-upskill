@@ -1,0 +1,684 @@
+[
+  {
+    "id": "01",
+    "title": "Professional Services Agreement",
+    "file": "01-professional-services.txt",
+    "source": "https://github.com/CommonPaper/PSA/blob/3fb650a72d229f6d6e6d64abebae5e83c6699535/psa.md",
+    "family": "Services framework",
+    "fields": [
+      {
+        "prompt": "A customer affiliate signs its own SOW. Which documents constitute its separate agreement?",
+        "options": [
+          "Every SOW previously signed by the corporate group",
+          "That SOW with the Key Terms and Standard Terms",
+          "The SOW and the provider’s invoice alone"
+        ],
+        "value": "That SOW with the Key Terms and Standard Terms",
+        "section": "§1.1 Providing Services",
+        "quote": "Each SOW together with the Key Terms and Standard Terms will constitute a separate agreement."
+      },
+      {
+        "prompt": "A proposed change is under review. What makes it binding under these terms?",
+        "options": [
+          "The provider estimating its cost",
+          "Written agreement by both parties",
+          "The other side missing a review meeting"
+        ],
+        "value": "Written agreement by both parties",
+        "section": "§1.3 Change Orders",
+        "quote": "until Provider and Customer agree in writing on the Change Order."
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "title": "Professional Services Agreement · SOW and Key Terms",
+    "file": "02-sow-key-terms.txt",
+    "source": "https://commonpaper.com/standards/professional-services-agreement/",
+    "family": "Services framework",
+    "fields": [
+      {
+        "prompt": "The SOW contradicts the incorporated Agreement. Which document controls the inconsistency under this cover-sheet wording?",
+        "options": [
+          "The SOW",
+          "The Agreement in every case",
+          "Whichever was last emailed"
+        ],
+        "value": "The SOW",
+        "section": "SOW and Agreement",
+        "quote": "If there is any inconsistency between this SOW and the Agreement, this SOW will control."
+      },
+      {
+        "prompt": "The parties select the optional acceptance process. Which event starts the resubmission clock?",
+        "options": [
+          "Receipt of the original invoice",
+          "Notice of rejection",
+          "Submission of the original deliverable"
+        ],
+        "value": "Notice of rejection",
+        "section": "Deliverables · Resubmission Period",
+        "quote": "from notice of rejection"
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "title": "Service Level Agreement",
+    "file": "03-service-level.txt",
+    "source": "https://github.com/CommonPaper/SLA/blob/5b0e6336f058a66c4976d70ecabf1f5fb9ef3af4/sla.md",
+    "family": "Service performance",
+    "fields": [
+      {
+        "prompt": "The support channel sends an automatic receipt immediately. What does this do to the response-time clock?",
+        "options": [
+          "It starts a new clock on the next working day",
+          "The clock still requires a specific acknowledgement",
+          "It stops the clock as a specific acknowledgement"
+        ],
+        "value": "The clock still requires a specific acknowledgement",
+        "section": "§2.2 Calculating Response Time",
+        "quote": "An automated response is not a specific acknowledgement for purposes of this SLA."
+      },
+      {
+        "prompt": "Which notice date controls eligibility for a service credit for an affected calendar month?",
+        "options": [
+          "Any time before the order expires",
+          "Within seven days after that month ends",
+          "Within seven days after the outage starts"
+        ],
+        "value": "Within seven days after that month ends",
+        "section": "§3.2 Requesting A Service Credit",
+        "quote": "within 7 days of the end of the month"
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "title": "Mutual Non-Disclosure Agreement",
+    "file": "04-mutual-nda.txt",
+    "source": "https://github.com/CommonPaper/Mutual-NDA/blob/2a3068b6c0ab6015c440f541d5b215bc3ac2f4cb/Mutual-NDA.md",
+    "family": "Information rights",
+    "fields": [
+      {
+        "prompt": "A recipient says a document it already held is exempt. What prior-possession condition must it demonstrate?",
+        "options": [
+          "Receipt from any employee of either party",
+          "Receipt on any earlier date, even under another confidentiality duty",
+          "Rightful prior knowledge or possession without confidentiality restrictions"
+        ],
+        "value": "Rightful prior knowledge or possession without confidentiality restrictions",
+        "section": "§3 Exceptions",
+        "quote": "it rightfully knew or possessed prior to receipt from the Disclosing Party without confidentiality restrictions"
+      },
+      {
+        "prompt": "A regulator compels disclosure. If legally permitted, when must the recipient notify the discloser?",
+        "options": [
+          "With reasonable advance notice",
+          "Only after disclosure has occurred",
+          "Within exactly seven days of the regulator’s request"
+        ],
+        "value": "With reasonable advance notice",
+        "section": "§4 Disclosures Required by Law",
+        "quote": "reasonable advance notice of the required disclosure"
+      }
+    ]
+  },
+  {
+    "id": "05",
+    "title": "Cloud Service Agreement",
+    "file": "05-cloud-service.txt",
+    "source": "https://github.com/CommonPaper/CSA/blob/3efceb01e3c8bfb7b302a5f34975aa2b084026a3/CSA.md",
+    "family": "Technology",
+    "fields": [
+      {
+        "prompt": "Which unpaid balance specifically qualifies under the payment limb of the suspension clause?",
+        "options": [
+          "An outstanding undisputed balance older than 30 days",
+          "Any disputed amount older than 30 days",
+          "Any unpaid invoice upon issue"
+        ],
+        "value": "An outstanding undisputed balance older than 30 days",
+        "section": "§2.2 Suspension",
+        "quote": "an outstanding, undisputed balance on its account for more than 30 days"
+      },
+      {
+        "prompt": "Which document controls a conflict about personal-data obligations if the parties have a DPA?",
+        "options": [
+          "The shorter document",
+          "The data processing agreement",
+          "The latest invoice"
+        ],
+        "value": "The data processing agreement",
+        "section": "§3.1 Personal Data",
+        "quote": "the terms of the DPA will control in the event of any conflict with this Agreement."
+      }
+    ]
+  },
+  {
+    "id": "06",
+    "title": "Data Processing Agreement",
+    "file": "06-processing.txt",
+    "source": "https://github.com/CommonPaper/DPA/blob/9f1c40d3fb0bb900397a919d058a9c0870f6b0f0/DPA.md",
+    "family": "Technology",
+    "fields": [
+      {
+        "prompt": "What outside deadline does this contract set for the provider’s notice after becoming aware of a Security Incident?",
+        "options": [
+          "72 hours from awareness",
+          "One month from completion of the investigation",
+          "72 hours after the regulator asks"
+        ],
+        "value": "72 hours from awareness",
+        "section": "§4.1 Security Incident Response",
+        "quote": "no later than 72 hours after becoming aware of the Security Incident"
+      },
+      {
+        "prompt": "How frequently may the customer make the written security-information requests described in §5.3?",
+        "options": [
+          "Only when renewing the agreement",
+          "Every time an individual sends an access request",
+          "Once a year"
+        ],
+        "value": "Once a year",
+        "section": "§5.3 Security Due Diligence",
+        "quote": "may only be made once a year"
+      }
+    ]
+  },
+  {
+    "id": "07",
+    "title": "AI Addendum",
+    "file": "07-ai-addendum.txt",
+    "source": "https://github.com/CommonPaper/AI-Addendum/blob/6d9b044df73a2477c177e5989fca7f8d27df9387/AI-Addendum.md",
+    "family": "Technology",
+    "fields": [
+      {
+        "prompt": "The cover page identifies neither Training Data nor Training Purposes. May the provider train a model on customer inputs or outputs?",
+        "options": [
+          "Yes, if the customer uses the service regularly",
+          "Yes, all processing permission includes training",
+          "No, the default withholds this training permission"
+        ],
+        "value": "No, the default withholds this training permission",
+        "section": "§1.3 Model Training",
+        "quote": "Provider may not use Customer's Inputs or Outputs to Train any Model."
+      },
+      {
+        "prompt": "Who makes the promise that users and submitters have the rights necessary to submit an input?",
+        "options": [
+          "The model publisher",
+          "The customer",
+          "Each downstream recipient directly"
+        ],
+        "value": "The customer",
+        "section": "§2.3 Rights to Input",
+        "quote": "Customer represents and warrants that it, all Users, and anyone submitting Input"
+      }
+    ]
+  },
+  {
+    "id": "08",
+    "title": "Software License Agreement",
+    "file": "08-software-license.txt",
+    "source": "https://github.com/CommonPaper/Software-License-Agreement/blob/8ea7de38148a8a0c235b7aaf31487028c2e519ca/Software-License-Agreement.md",
+    "family": "Technology",
+    "fields": [
+      {
+        "prompt": "Where may the customer install this software for the Permitted Uses under the standard grant?",
+        "options": [
+          "Only on systems owned by the provider",
+          "On systems it owns or controls",
+          "On any system to which it can send a copy"
+        ],
+        "value": "On systems it owns or controls",
+        "section": "§1.1 License",
+        "quote": "on systems owned or controlled by Customer for the Permitted Uses"
+      },
+      {
+        "prompt": "Which list may the customer request under the open-source provision?",
+        "options": [
+          "Only components created by the customer",
+          "Every component in every provider product",
+          "Components in the particular version it uses"
+        ],
+        "value": "Components in the particular version it uses",
+        "section": "§1.5 Open Source Software",
+        "quote": "a list of Open Source Software contained in the particular version of Software being used by Customer"
+      }
+    ]
+  },
+  {
+    "id": "09",
+    "title": "Pilot Agreement",
+    "file": "09-pilot.txt",
+    "source": "https://github.com/CommonPaper/Pilot-Agreement/blob/5e7cdd4678cd9d6b3178872cce4a01d632f41f14/Pilot-Agreement.md",
+    "family": "Technology",
+    "fields": [
+      {
+        "prompt": "What is the stated purpose limit on access during the Pilot Period?",
+        "options": [
+          "Resale to a pilot customer",
+          "The customer’s Evaluation Purposes",
+          "Any internal production use"
+        ],
+        "value": "The customer’s Evaluation Purposes",
+        "section": "§1.1 Access and Use",
+        "quote": "solely for Customer's Evaluation Purposes"
+      },
+      {
+        "prompt": "Who takes responsibility for the accuracy of Customer Content under the pilot?",
+        "options": [
+          "The provider after upload",
+          "The provider’s support representative",
+          "The customer"
+        ],
+        "value": "The customer",
+        "section": "§1.4 Customer Content",
+        "quote": "Customer is responsible for the accuracy and content of Customer Content."
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "title": "Partnership Agreement",
+    "file": "10-partnership.txt",
+    "source": "https://github.com/CommonPaper/Partnership-Agreement/blob/6edeb5a285206893cfd0ac482267db44d90f317c/Partnership-Agreement.md",
+    "family": "Channel relationships",
+    "fields": [
+      {
+        "prompt": "A partner wants to use brand assets for a separate campaign. What limits the grant even within the Territory?",
+        "options": [
+          "Territory alone authorizes any campaign",
+          "Holding the assets permits unrestricted use during the term",
+          "Use must be necessary for the partner to perform its Obligations"
+        ],
+        "value": "Use must be necessary for the partner to perform its Obligations",
+        "section": "§3.1 Trademark License",
+        "quote": "solely as necessary for Licensee to perform its Obligations"
+      },
+      {
+        "prompt": "The licensor requests samples of proposed brand use. What step must precede that use?",
+        "options": [
+          "Submit the samples for prior written approval",
+          "Include them in the next annual report",
+          "Obtain oral approval from any sales representative"
+        ],
+        "value": "Submit the samples for prior written approval",
+        "section": "§3.4 Samples and Approvals",
+        "quote": "submit samples of its proposed uses of the Brand Elements to Licensor for prior written approval."
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "title": "Design Partner Agreement",
+    "file": "11-design-partner.txt",
+    "source": "https://github.com/CommonPaper/Design-Partner-Agreement/blob/ab676a7a4b68ae84f1cfdba9f49a514d3aaa6694/design-partner-agreement.md",
+    "family": "Channel relationships",
+    "fields": [
+      {
+        "prompt": "Can the partner supply feedback that the provider is forbidden to use for the program’s improvement purpose?",
+        "options": [
+          "The partner must send it and flag the restriction",
+          "The partner promises to withhold that feedback",
+          "The provider must accept every proposed restriction"
+        ],
+        "value": "The partner promises to withhold that feedback",
+        "section": "§1.3 Product Improvement",
+        "quote": "Partner will not give any Feedback that Provider cannot use in this manner or for the purpose."
+      },
+      {
+        "prompt": "One party wants to end this design arrangement without citing a breach. What does the clause require?",
+        "options": [
+          "30 days of advance notice",
+          "Written evidence of two failed milestones",
+          "Immediate termination by invoice"
+        ],
+        "value": "30 days of advance notice",
+        "section": "§3.2 Termination",
+        "quote": "by giving the other party 30 days advance notice"
+      }
+    ]
+  },
+  {
+    "id": "12",
+    "title": "Business Associate Agreement",
+    "file": "12-business-associate.txt",
+    "source": "https://github.com/CommonPaper/BAA/blob/5f1fd992df1d0c78bf69997e1881e4107fa75695/BAA.md",
+    "family": "Technology",
+    "fields": [
+      {
+        "prompt": "Before allowing an otherwise permitted subcontractor to handle protected health information, what safeguard must be in place?",
+        "options": [
+          "A binding written agreement with protections substantially similar to and no less stringent than the BAA",
+          "Only an oral assurance that the subcontractor is insured",
+          "A promise to request a contract after the first disclosure"
+        ],
+        "value": "A binding written agreement with protections substantially similar to and no less stringent than the BAA",
+        "section": "§1.7 Subcontractors",
+        "quote": "requiring the Subcontractor to protect PHI under terms substantially similar to and no less stringent than this BAA"
+      },
+      {
+        "prompt": "Under this BAA’s support provision, what is the latest the provider may respond to the company on an individual-rights request?",
+        "options": [
+          "Ten calendar months",
+          "Ten business days",
+          "Thirty calendar days after the company closes the request"
+        ],
+        "value": "Ten business days",
+        "section": "§1.10 Individual Requests",
+        "quote": "in no event will Provider's response take more than ten business days"
+      }
+    ]
+  },
+  {
+    "id": "13",
+    "title": "Short Form Contract",
+    "file": "13-short-form.txt",
+    "source": "https://www.gov.uk/government/publications/the-short-form-contract",
+    "family": "Goods and services",
+    "fields": [
+      {
+        "prompt": "The buyer pays for goods before delivery completes. When does ownership transfer under the conditions?",
+        "options": [
+          "Upon payment for those goods",
+          "After the later of delivery and payment",
+          "Only after the warranty expires"
+        ],
+        "value": "Upon payment for those goods",
+        "section": "Conditions §4.2.2 Goods clauses",
+        "quote": "for those Goods, whichever is earlier."
+      },
+      {
+        "prompt": "What contractual status do these conditions give late delivery of services?",
+        "options": [
+          "A default of the contract",
+          "An automatic transfer of title",
+          "An automatic extension"
+        ],
+        "value": "A default of the contract",
+        "section": "Conditions §4.3.1 Services clauses",
+        "quote": "Late Delivery of the Services will be a default of the Contract."
+      }
+    ]
+  },
+  {
+    "id": "14",
+    "title": "Inspection of Services · Fixed-Price",
+    "file": "14-inspect-services.txt",
+    "source": "https://www.acquisition.gov/far/52.246-4",
+    "family": "Service performance",
+    "fields": [
+      {
+        "prompt": "Who must provide an inspection system acceptable to the Government?",
+        "options": [
+          "The contractor",
+          "The contracting officer",
+          "The first subcontractor on site"
+        ],
+        "value": "The contractor",
+        "section": "52.246-4(b)",
+        "quote": "The Contractor shall provide and maintain an inspection system acceptable to the Government"
+      },
+      {
+        "prompt": "Repeating defective services cannot fix them. Which price remedy does this passage permit?",
+        "options": [
+          "Automatically retain all unpaid fees regardless of value",
+          "Recover a fixed sum for every missed date",
+          "Reduce the price to reflect the reduced value"
+        ],
+        "value": "Reduce the price to reflect the reduced value",
+        "section": "52.246-4(e)(2)",
+        "quote": "Reduce the contract price to reflect the reduced value of the services performed."
+      }
+    ]
+  },
+  {
+    "id": "15",
+    "title": "Responsibility for Supplies",
+    "file": "15-responsibility-supplies.txt",
+    "source": "https://www.acquisition.gov/far/52.246-16",
+    "family": "Goods and services",
+    "fields": [
+      {
+        "prompt": "Absent an express earlier transfer, which event passes title to conforming supplies?",
+        "options": [
+          "Formal acceptance",
+          "Unloading at any government site",
+          "Delivery to the first carrier in every case"
+        ],
+        "value": "Formal acceptance",
+        "section": "52.246-16(a)",
+        "quote": "shall pass to the Government upon formal acceptance"
+      },
+      {
+        "prompt": "Nonconformity gives a right of rejection. Under this paragraph, how long does the contractor keep the risk?",
+        "options": [
+          "Until the first visual inspection",
+          "Until cure or acceptance",
+          "Only until the carrier signs the receipt"
+        ],
+        "value": "Until cure or acceptance",
+        "section": "52.246-16(c)",
+        "quote": "remains with the Contractor until cure or acceptance"
+      }
+    ]
+  },
+  {
+    "id": "16",
+    "title": "Progress Payments",
+    "file": "16-progress-payments.txt",
+    "source": "https://www.acquisition.gov/far/52.232-16",
+    "family": "Financing",
+    "fields": [
+      {
+        "prompt": "Under the published basic clause, how frequently will the Government make approved progress payments?",
+        "options": [
+          "Weekly if the costs were paid in cash",
+          "Daily after title vests",
+          "No more frequently than monthly"
+        ],
+        "value": "No more frequently than monthly",
+        "section": "52.232-16, basic clause, opening paragraph",
+        "quote": "when requested as work progresses, but not more frequently than monthly"
+      },
+      {
+        "prompt": "Assume only eligible incurred costs, no subcontract financing, no previous progress payments and no other limit binding. Which base percentage is used?",
+        "options": [
+          "80% of the full price at inception",
+          "100% of the expected margin",
+          "80% of incurred costs"
+        ],
+        "value": "80% of incurred costs",
+        "section": "52.232-16(a)(1), basic clause",
+        "quote": "80 percent of the Contractor’s total costs incurred under this contract"
+      }
+    ]
+  },
+  {
+    "id": "17",
+    "title": "Stop-Work Order",
+    "file": "17-stop-work.txt",
+    "source": "https://www.acquisition.gov/far/52.242-15",
+    "family": "Services framework",
+    "fields": [
+      {
+        "prompt": "The original stop-work period is running out. What does the printed basic clause require to extend the period beyond its stated duration?",
+        "options": [
+          "No action because every stop is indefinite",
+          "A decision of any site manager",
+          "Agreement of the parties"
+        ],
+        "value": "Agreement of the parties",
+        "section": "52.242-15(a), basic clause",
+        "quote": "for any further period to which the parties may agree"
+      },
+      {
+        "prompt": "Before considering discretionary late relief, when should the contractor assert its right to the adjustment?",
+        "options": [
+          "Within 30 days from the original order in every case",
+          "On the next annual anniversary",
+          "Within 30 days after the stop period ends"
+        ],
+        "value": "Within 30 days after the stop period ends",
+        "section": "52.242-15(b)(2), basic clause",
+        "quote": "within 30 days after the end of the period of work stoppage"
+      }
+    ]
+  },
+  {
+    "id": "18",
+    "title": "Changes · Fixed-Price",
+    "file": "18-changes.txt",
+    "source": "https://www.acquisition.gov/far/52.243-1",
+    "family": "Services framework",
+    "fields": [
+      {
+        "prompt": "A contracting officer issues a written change within the general scope for specially made supplies. Which change is expressly listed?",
+        "options": [
+          "Method of shipment or packing",
+          "The entire subject matter of the purchase",
+          "Identity of the contracting agency"
+        ],
+        "value": "Method of shipment or packing",
+        "section": "52.243-1(a)(2), basic clause",
+        "quote": "Method of shipment or packing."
+      },
+      {
+        "prompt": "The parties disagree on the resulting adjustment. What happens to performance of the changed contract under this clause?",
+        "options": [
+          "The contractor proceeds while the dispute is handled",
+          "The contractor can wait until judgment to resume",
+          "The contract automatically expires"
+        ],
+        "value": "The contractor proceeds while the dispute is handled",
+        "section": "52.243-1(e), basic clause",
+        "quote": "nothing in this clause shall excuse the Contractor from proceeding with the contract as changed"
+      }
+    ]
+  },
+  {
+    "id": "19",
+    "title": "Insurance · Work on a Government Installation",
+    "file": "19-insurance.txt",
+    "source": "https://www.acquisition.gov/far/52.228-5",
+    "family": "Premises and works",
+    "fields": [
+      {
+        "prompt": "Before beginning work, what evidence step must the contractor take about its required insurance?",
+        "options": [
+          "Notify the contracting officer in writing that insurance was obtained",
+          "Notify only each subcontractor orally",
+          "Wait for a loss before disclosing any insurance"
+        ],
+        "value": "Notify the contracting officer in writing that insurance was obtained",
+        "section": "52.228-5(b)",
+        "quote": "notify the Contracting Officer in writing that the required insurance has been obtained"
+      },
+      {
+        "prompt": "Who keeps copies of the subcontractors’ proofs of insurance under this clause?",
+        "options": [
+          "Only the subcontractors themselves",
+          "Only the insurance regulator",
+          "The prime contractor"
+        ],
+        "value": "The prime contractor",
+        "section": "52.228-5(c)",
+        "quote": "The Contractor shall maintain a copy of all subcontractors’ proofs of required insurance"
+      }
+    ]
+  },
+  {
+    "id": "20",
+    "title": "Protection of Existing Vegetation, Structures, Equipment, Utilities, and Improvements",
+    "file": "20-existing-structures.txt",
+    "source": "https://www.acquisition.gov/far/52.236-9",
+    "family": "Premises and works",
+    "fields": [
+      {
+        "prompt": "On a covered work site, what permits the contractor to remove trees under this clause?",
+        "options": [
+          "Specific authorization",
+          "An internal time-saving estimate",
+          "A subcontractor’s general site access badge"
+        ],
+        "value": "Specific authorization",
+        "section": "52.236-9(a)",
+        "quote": "only remove trees when specifically authorized to do so"
+      },
+      {
+        "prompt": "The contractor fails to repair covered damage promptly. What may the contracting officer do?",
+        "options": [
+          "Cancel the right to repair without recourse",
+          "Demand ownership of all site equipment",
+          "Arrange the necessary work and charge its cost to the contractor"
+        ],
+        "value": "Arrange the necessary work and charge its cost to the contractor",
+        "section": "52.236-9(b)",
+        "quote": "have the necessary work performed and charge the cost to the Contractor"
+      }
+    ]
+  },
+  {
+    "id": "21",
+    "title": "Use and Charges",
+    "file": "21-use-charges.txt",
+    "source": "https://www.acquisition.gov/far/52.245-9",
+    "family": "Premises and works",
+    "fields": [
+      {
+        "prompt": "Which task counts in rental time for nongovernmental use of the property?",
+        "options": [
+          "Setup for that use",
+          "Only hours of production after setup",
+          "Every hour of the entire calendar rental period regardless of use"
+        ],
+        "value": "Setup for that use",
+        "section": "52.245-9(a) Rental time",
+        "quote": "It includes time to set up the property for such purposes"
+      },
+      {
+        "prompt": "For other work outside the government-contract and subcontract limbs, what permits use without charge?",
+        "options": [
+          "A rental estimate prepared by the contractor",
+          "Specific written authorization by the contracting officer",
+          "An oral request from a non-government client"
+        ],
+        "value": "Specific written authorization by the contracting officer",
+        "section": "52.245-9(b)(3)",
+        "quote": "specifically authorizes in writing use without charge for such work"
+      }
+    ]
+  },
+  {
+    "id": "22",
+    "title": "Default · Fixed-Price Supply and Service",
+    "file": "22-default.txt",
+    "source": "https://www.acquisition.gov/far/52.249-8",
+    "family": "Goods and services",
+    "fields": [
+      {
+        "prompt": "For a specified failure to make progress endangering performance, what is the default cure period after receipt of the notice specifying failure?",
+        "options": [
+          "A full year after the final invoice",
+          "10 days unless a longer period is authorized in writing",
+          "10 days from contract signature"
+        ],
+        "value": "10 days unless a longer period is authorized in writing",
+        "section": "52.249-8(a)(2)",
+        "quote": "within 10 days (or more if authorized in writing by the Contracting Officer)"
+      },
+      {
+        "prompt": "The Government terminates only part of the contract. What must happen to the other work?",
+        "options": [
+          "The entire remaining contract automatically suspends",
+          "The remaining work is automatically novated",
+          "The contractor must continue the work that remains"
+        ],
+        "value": "The contractor must continue the work that remains",
+        "section": "52.249-8(b)",
+        "quote": "the Contractor shall continue the work not terminated"
+      }
+    ]
+  }
+]

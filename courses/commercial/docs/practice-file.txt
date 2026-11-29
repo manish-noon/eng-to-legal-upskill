@@ -1,0 +1,28 @@
+WORKSHOP FILE • ORIGINAL FICTION
+Review copy for Workshops 2 and 3. All parties, work, dates, prices and proposed changes are invented for this exercise. Currency is AED.
+
+Mandate from the buyer
+A flume laboratory needs a specialist to build four scale models of harbour entrances for a sequence of wave tests. It can perform an assessment within eight working days of receipt of a complete evidence bundle. It cannot test bare models. It has authority to buy the four models; moving the test week or accepting a loss above 24,000 requires the project director.
+
+A. Framework for fabrication services. Signed by the laboratory and the fabricator.
+A1. Each signed work order specifies quantities, tests and price. A work order may change the framework only by identifying the affected paragraph and stating its replacement.
+A2. The laboratory has fifteen working days following delivery of each model and its test evidence to give written acceptance or a list of failed tests. Silence alone does not accept a model. The fabricator may correct a failed model and resubmit it with fresh results.
+A3. The invoice is payable twenty calendar days after written acceptance of the relevant model and receipt of its correct invoice, whichever occurs later. Undisputed models may be invoiced separately.
+A4. The fabricator’s total liability for physical damage to test equipment is limited to 30,000 across all four models. Payments for earlier damage use up that limit. No recovery for lost research time is available. Assume both restrictions are effective for this exercise.
+A5. A variation takes effect when signed by the laboratory’s project director and the fabricator’s authorised manager. A test engineer can record results and accept a passing model. The engineer cannot change price, scope or risk allocation.
+
+B. Work order 7. Signed by both parties.
+B1. Four models at 18,000 each. Each model must fit the gauge and withstand a thirty-minute flow test. The evidence bundle includes a gauge photograph and a signed result sheet bearing the model number.
+B2. This order replaces the fifteen-working-day period in A2 with ten working days. All other elements of A2 continue.
+B3. The fabricator will transport the models in two batches. Dispatch notes establish collection; the lab signs a separate receipt on arrival.
+
+C. Variation 1. Signed by both authorised people after work order 7.
+C1. One model requires a removable wall. The additional price is 3,000 for that model only. All other prices, evidence requirements and tests continue.
+
+D. Proposed variation 2. Tracked draft, awaiting both signatures.
+D1. Proposed addition: A model is accepted five working days after it arrives unless the laboratory sends objections by then, even without the evidence bundle.
+Fabricator’s cover comment: We need a date after which the team can move on. Can the laboratory commit to a quick second test once we correct a failure?
+Buyer’s working note: A blanket extension of the test period would solve little. Get a complete bundle first, then give the workshop a predictable answer. Confirm who decides if the programme needs a new test week.
+
+E. Evidence at the review date.
+The laboratory has received two models. It gave written acceptance for the unchanged model after both tests passed and received a correct invoice for 18,000 on the same day. The model with the removable wall arrived without its signed result sheet. The engineer acknowledged physical receipt only. No other model has arrived. The parties have paid 9,000 under A4 for earlier damage, with no other claims against the limit.

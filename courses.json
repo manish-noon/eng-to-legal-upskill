@@ -22,5 +22,17 @@
     "modules": 16,
     "hours": "16–21h study + 4h 53m audio",
     "cover": "courses/aviation/assets/apron.webp"
+  },
+  {
+    "id": "commercial",
+    "title": "Working the commercial contract",
+    "subtitle": "Master services agreements and everyday commercial contracts",
+    "description": "Start with a single promise. Read a complete contract pack, negotiate a workable fallback, price the risk and hand signed obligations to their owners.",
+    "path": "courses/commercial/",
+    "podcast": "courses/commercial/podcast.html",
+    "status": "review",
+    "modules": 16,
+    "hours": "18–24h study + 4h 42m audio",
+    "cover": "courses/commercial/assets/workbench.webp"
   }
 ]

@@ -31,7 +31,7 @@ function showHome(section) {
     el('div',{class:'mast-grid'},
       el('h1',{},EDITION.title[0],el('em',{},EDITION.title[1])),
       el('p',{},EDITION.description)),
-    el('div',{class:'journal-line journal-meta'},el('span',{},`${units.length} modules · ${LABS.length} labs · ${EDITION.exhibits} filed exhibits`),
+    el('div',{class:'journal-line journal-meta'},el('span',{},`${units.length} modules · ${LABS.length} labs · ${EDITION.exhibits} ${EDITION.exhibitLabel || 'filed exhibits'}`),
       el('span',{},`${completed} / ${units.length} modules completed`)));
   const feature = el('section',{class:'cover-story','aria-label':'Your next lesson'},
     el('img',{src:EDITION.image,alt:EDITION.alt,width:1500,height:1000,fetchpriority:'high'}),
@@ -55,7 +55,7 @@ function showHome(section) {
     groups.append(list);
   }
   curriculum.append(groups);
-  const labs = el('section',{id:'labs',class:'journal-section'},el('h2',{},'Labs on real documents'),
+  const labs = el('section',{id:'labs',class:'journal-section'},el('h2',{},EDITION.labLabel || 'Labs on real documents'),
     el('div',{class:'cards'},LABS.map(([key,label,detail])=>el('a',{href:'#/lab/'+key},
       el('span',{class:'kicker'},label.split(' · ')[0]),el('b',{},label.split(' · ')[1]),el('span',{},detail),
       P.labs[key]?el('small',{class:EDITION.isLabComplete?.(key,P.labs[key])===false?'mut':'ok'},P.labs[key]):null))));
