@@ -22,7 +22,15 @@ function showHome(section) {
   const main = document.getElementById('main');
   main.replaceChildren();
   const next = MODS.find(([id])=>!modScore(id).complete);
-  const [id,title,group] = next || MODS[MODS.length-1];
+  const workshop = !next && EDITION.includeWorkshopsInProgress
+    ? LABS.find(([key])=>!EDITION.isLabComplete(key,P.labs[key])) : null;
+  const [id,lesson,part] = next || MODS[MODS.length-1];
+  const title = workshop ? workshop[1].split(' · ')[1] : lesson;
+  const group = workshop ? 'Contract workshops' : part;
+  const href = workshop ? '#/lab/'+workshop[0] : '#/m/'+id;
+  let action = 'Review';
+  if (workshop) action = P.labs[workshop[0]] ? 'Resume' : 'Start';
+  else if (next && !modScore(id).answeredAll) action = modScore(id).ans ? 'Resume' : 'Start';
   const units = MODS.filter(([mid])=>mid.startsWith('m'));
   const completed = units.filter(([mid])=>modScore(mid).complete).length;
 
@@ -33,12 +41,12 @@ function showHome(section) {
       el('p',{},EDITION.description)),
     el('div',{class:'journal-line journal-meta'},el('span',{},`${units.length} modules · ${LABS.length} labs · ${EDITION.exhibits} ${EDITION.exhibitLabel || 'filed exhibits'}`),
       el('span',{},`${completed} / ${units.length} modules completed`)));
-  const feature = el('section',{class:'cover-story','aria-label':'Your next lesson'},
+  const feature = el('section',{class:'cover-story','aria-label':workshop ? 'Your next workshop' : 'Your next lesson'},
     el('img',{src:EDITION.image,alt:EDITION.alt,width:1500,height:1000,fetchpriority:'high'}),
     el('div',{class:'cover-caption'},
-      el('div',{},el('span',{class:'cover-label'},next ? 'Next in your course' : 'Course complete'),
+      el('div',{},el('span',{class:'cover-label'},next || workshop ? 'Next in your course' : 'Course complete'),
         el('h2',{},title),el('span',{class:'cover-part'},group)),
-      el('a',{class:'cover-action',href:'#/m/'+id},next ? (modScore(id).ans?'Resume':'Start') : 'Review',' →')));
+      el('a',{class:'cover-action',href},action,' →')));
   main.append(masthead,el('div',{class:'front-spread'},feature,courseMap(next?.[0])));
   const curriculum = el('section',{id:'curriculum',class:'journal-section'},
     el('h2',{},'The curriculum'));

@@ -1,0 +1,28 @@
+FINAL PRACTICAL • FICTIONAL NEGOTIATION
+Review time: Tuesday, 10:00. All amounts are in AED for this one job.
+
+The client
+You advise a survey studio. A sculpture garden wants a set of brass markers aligned with the shadows its sculptures cast at the autumn opening. The studio has signed a master services agreement (MSA) with the garden. The new order is still under discussion.
+
+A. Signed MSA
+A1. A job begins only when the studio’s commercial director and the garden’s authorised buyer have signed its work order. To change an MSA term for a job, identify the section and its replacement in the signed order.
+A2. The studio must supply a signed survey and a numbered marker plan. The garden’s engineering lead checks both against the reference marks and records written acceptance or the failed tests.
+A3. The studio’s total liability for direct physical rework on an order is limited to 18,000 for that order. The garden bears lost ticket income. The limit applies to all rework claims combined.
+A4. The studio releases its survey report within five working days after the garden supplies a final site plan and uninterrupted access to the marked area. If an input arrives late, the studio records the delay and the parties confirm a revised timetable in writing.
+
+B. Work order 4 • buyer’s draft, unsigned
+B1. One survey, one installation check and one report for a fixed fee of 48,000. The deliverables and acceptance tests in A2 apply.
+B2. For this order only, replace the 18,000 in A3 with 40,000. All other provisions of A3 continue.
+B3. The site manager may confirm receipt of a plan, arrange access and record a test. Both signers specified in A1 must approve any change to the order.
+Margin comment from buyer: We need a credible remedy if the crew has to lift and reset a marker. The opening-week programme matters more to us than the number in isolation.
+
+C. Buyer’s email • conditional proposal, unsigned
+Our authorised buyer will consider an aggregate rework limit of 24,000 if you deliver the report within two working days of receiving both the final plan and the agreed uninterrupted access. Send us exact wording for B2 and A4. We can leave the price and the two A2 tests as drafted. The site manager is ready to start on Tuesday afternoon.
+
+D. Private instructions from the studio for this exercise
+D1. The fee is 48,000. Certain costs to perform are 34,000 under either timetable, including a reserved surveyor for the faster report. Use one event over this order: 25% chance of a 52,000 covered direct rework bill. No previous claims. Use the limits as effective for the exercise. The studio pays up to the applicable limit. Its insurer will then reimburse 12,000 of that payment, or the payment itself if smaller. No other recovery, credit, tax, cost or event applies. The studio can finance the whole payment until the insurer pays.
+D2. The studio needs expected contribution of at least 8,000 from the order. Expected contribution is fee minus certain costs minus expected retained loss. In any one covered event it can retain at most 15,000 after insurance. Only the board can increase that authority. It will not meet before the offer expires.
+D3. The studio’s commercial director can sign until Wednesday at 16:00. The buyer has another surveyor available the following week, but that would sacrifice its preferred opening slot. The studio can reserve the early surveyor until the deadline and cannot start early at its own risk. If no package fits by then, release the slot and decline this order. The MSA is still available for future work.
+
+Your instruction
+Decide what the studio should tell the buyer today. Use the current draft and the conditional offer as separate economic cases. Give the director a private recommendation, the buyer a sendable counter, and operations an instruction it can follow the morning the parties sign.

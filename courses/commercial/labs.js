@@ -5,14 +5,10 @@ function labHead(view,id,intro) {
   view.append(el('div',{class:'kicker'},title.split(' · ')[0]),el('h1',{},title.split(' · ')[1]),el('p',{class:'lede'},intro));
 }
 function markLab(id,result) {
+  const best = workshopScore(P.labs[id]);
+  const attempt = workshopScore(result);
+  if (best && attempt && best.total === attempt.total && best.earned > attempt.earned) return;
   P.labs[id]=result; saveP(); renderSide();
-}
-function savedText(key) {
-  const saved=LS.get('cc_saved',{});
-  return saved[key] || '';
-}
-function keepText(key,value) {
-  const saved=LS.get('cc_saved',{}); saved[key]=value; LS.set('cc_saved',saved);
 }
 function memoField(label,key) {
   const area=el('textarea',{rows:4,oninput:event=>keepText(key,event.target.value)});
@@ -90,8 +86,8 @@ LAB.issues=async function(view) {
   const areas=prompts.map((p,i)=>memoField(p,'issues'+i));const out=resultArea();
   form.append(...areas,button('Compare my draft',()=>{
     if(areas.some(a=>!a.querySelector('textarea').value.trim())){out.textContent='Write all three parts first.';return;}
-    out.replaceChildren(el('h3',{},'One workable response'),el('p',{},'A2 and B2 govern today. D1 would let missing evidence and five days of silence turn physical receipt into acceptance. A3 could then move the payment date.'),
-      el('p',{},'Proposed edit: The laboratory will issue a pass or a list of failed tests within eight working days after it receives the model, the gauge photograph and the signed result sheet. The same clock applies to a corrected submission. Silence leaves acceptance open.'),
+    out.replaceChildren(el('h3',{},'One workable response'),el('p',{},'A2 and B2 govern today. D1 would let missing evidence and five days of silence turn physical receipt into acceptance. A3 expressly requires written acceptance and a correct invoice. D1 would deem a silent buyer to have accepted. The drafts leave open whether silence can start the payment clock. Settle that point in both clauses.'),
+      el('p',{},'Proposed edit: The laboratory will issue a pass or a list of failed tests within eight working days after it receives the model, the gauge photograph and the signed result sheet. The same clock applies to a corrected submission. Silence leaves acceptance open. For A3, the payment period begins only after both written acceptance and receipt of a correct invoice.'),
       el('p',{},'Margin comment: Your team needs a release date. Can we reserve a retest slot and escalate a missed response to both project leads the next morning? We can promise a response once the file is complete.'),
       el('p',{},'Fallback: retain B2’s ten days and book a short retest slot by agreement. Do not move the test week or exceed the loss mandate without the director. After signature the test engineer logs receipt of all three items and stores the dated result.'),
       el('p',{},'Self-check: point to a controlling clause, choose a realistic clock, preserve a remedy, specify approval, and identify the record that starts the clock.'));

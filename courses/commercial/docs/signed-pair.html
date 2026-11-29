@@ -13,7 +13,7 @@
 <p><b>File A · X4 Pharmaceuticals and Aptuit (Oxford).</b> The master services agreement (MSA) took effect on 19 February 2016. Both parties signed it. The exhibit ends with an unfilled statement of work (SOW) form. Read the second amendment when assessing liability. <a href="https://www.sec.gov/Archives/edgar/data/1501697/000162828020003484/ex1038masterservicesag.htm" target="_blank" rel="noopener">Signed MSA</a> · <a href="https://www.sec.gov/Archives/edgar/data/1501697/000162828021005202/aptuitamendment2.htm" target="_blank" rel="noopener">Amendment 2</a>.</p>
 <p><b>File B · Opiant Pharmaceuticals and Summit Biosciences.</b> The signed MSA took effect on 1 July 2020. Its Exhibit A contains a project scope agreement (PSA) signed on 22 July. Two PSA appendices are marked as removed. Distinguish a master-level default from an amount or date that would require the missing papers. <a href="https://www.sec.gov/Archives/edgar/data/1385508/000138550820000087/summitmasterservicesagreem.htm" target="_blank" rel="noopener">Signed MSA and PSA</a> · <a href="https://www.sec.gov/Archives/edgar/data/1385508/000138550820000087/opiant-8xk_summit.htm" target="_blank" rel="noopener">Issuer's filing, item 1.01</a>.</p>
 <h2>Make the call before comparing</h2>
-<p>Work in your own words. Read the actual exhibits. For each answer name the instrument and section. A useful citation lets a colleague find your sentence without reading the whole agreement again.</p>
+<p>Your draft is saved in this browser as you write. Read the actual exhibits. For each answer name the instrument and section. A useful citation lets a colleague find your sentence without reading the whole agreement again.</p>
 <form id="prediction">
 <p><label for="a-clock"><b>1. Inspect and pay.</b> Which file explicitly protects review time when the test records arrive late? Which one gives a separate clock for a hidden defect? Find the invoice clock in each and identify what remains unknown for File B's project.</label></p>
 <textarea id="a-clock" name="inspection" class="wide" rows="3" cols="36" required></textarea>
@@ -36,8 +36,14 @@
 <p>At the next negotiation ask the client which record it receives late, how many orders it expects, and who can pay during a claim. A multiple of fees can protect less than a smaller multiple on a broader base. These two files show agreed drafting and one documented later change. They supply no evidence of the original opening offers, the reason someone conceded or the frequency of either outcome.</p></section>
 <noscript><p>Enable JavaScript to compare your answers on this page. The agreements above remain available for independent reading.</p></noscript>
 </article></main>
+<script src="../api.js"></script>
 <script>
 const predictionForm = document.getElementById('prediction');
+for (const field of predictionForm.querySelectorAll('textarea')) {
+  const key = 'signed-pair-' + field.name;
+  field.value = savedText(key);
+  field.addEventListener('input', () => keepText(key,field.value));
+}
 predictionForm.addEventListener('submit', event => {
   event.preventDefault();
   const response = document.getElementById('comparison');

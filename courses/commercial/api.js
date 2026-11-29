@@ -7,6 +7,17 @@ const LS = {
   },
   set(key,value) { localStorage.setItem(key,JSON.stringify(value)); }
 };
+function savedText(key) {
+  const saved=LS.get('cc_saved',{});
+  return saved[key] || '';
+}
+function keepText(key,value) {
+  const saved=LS.get('cc_saved',{}); saved[key]=value; LS.set('cc_saved',saved);
+}
+function workshopScore(value) {
+  const parts = /^(\d+) \/ (\d+)\b/.exec(value || '');
+  return parts ? {earned:Number(parts[1]), total:Number(parts[2])} : null;
+}
 let exhibits;
 async function publicExhibits() {
   if (!exhibits) {

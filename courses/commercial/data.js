@@ -29,5 +29,6 @@ const LABS = [
   ['exposure','Lab 5 · Price the retained risk','Trace a loss through exclusions, the remaining cap and collectible recovery.'],
   ['desk','Lab 6 · Make the call','Give a verdict on three client mandates. Check the worst cash call as well as the expected cost.'],
   ['cold','Lab 7 · Review a fresh agreement','Read a complete public form. Draft a clause-cited memo and assign the work after signature.'],
-  ['draft','Lab 8 · Draft the work order','Turn a brief into operative scope, an acceptance test, a price and two named handover actions.']
+  ['draft','Lab 8 · Draft the work order','Turn a brief into operative scope, an acceptance test, a price and two named handover actions.'],
+  ['supplier','Lab 9 · Advise the supplier','Read an unsigned order, work out the margin and retained loss, then write and download your own decision memo.']
 ];

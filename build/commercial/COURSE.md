@@ -24,3 +24,5 @@ The reader is a fast commercial decision-maker beginning without a legal vocabul
 | 16 Make and run the decision | Quantify the retained loss, apply client limits, recommend sign/negotiate/walk and assign actions. |
 
 The first fourteen modules teach mechanics. The last two turn them into a decision. Public institutional forms illustrate what a particular instrument says. Worked files, client mandates, offers and figures are original fictional exercises. A form or opening draft does not establish a market norm or a signed outcome.
+
+The final supplier workshop takes the other side of the table. Read the master, an unsigned order, a conditional offer and the studio’s financial authority. Give the buyer a workable counter, keep the fee floor in the director’s private memo and assign the first operational actions. The learner can download their own memo.

@@ -12,14 +12,22 @@ function belongsToModule(questionId, moduleId) {
   return questionId.startsWith(moduleId+'q') || questionId.startsWith(moduleId+'n');
 }
 
-function modScore(mid){const n=ASSESSMENT_SIZES[mid] || P.counts[mid] || 0;let ans=0,first=0;for(const[id,v]of Object.entries(P.items)){if(belongsToModule(id,mid)){if(v.done)ans++;if(v.done&&v.first)first++}}return{n,ans,first,pct:n?Math.round(100*first/n):0,complete:n>0&&ans>=n}}
+function modScore(mid) {
+  const n = ASSESSMENT_SIZES[mid] || P.counts[mid] || 0;
+  const answers = Object.entries(P.items).filter(([id,item])=>belongsToModule(id,mid) && item.done);
+  const ans = answers.length;
+  const first = answers.filter(([,item])=>item.first).length;
+  const answeredAll = n > 0 && ans >= n;
+  const complete = answeredAll && (mid === 'd00' || first / n >= 0.8);
+  return {n,ans,first,pct:n ? Math.round(100 * first / n) : 0,answeredAll,complete};
+}
 
 function renderSide(){const cur=location.hash||'#/home';const s=$('#side');s.innerHTML='';
   const tot=MODS.reduce((a,[id])=>{const m=modScore(id);a.n+=m.n||10;a.a+=m.ans;return a},{n:0,a:0});const pct=Math.round(100*tot.a/tot.n);
-  s.append(el('h1',{},'Working the commercial contract'),el('div',{class:'sub'},`MSAs and commercial agreements · ${pct}% complete`),el('div',{class:'bar'},el('i',{style:`width:${pct}%`})));
+  s.append(el('h1',{},'Working the commercial contract'),el('div',{class:'sub'},`MSAs and commercial agreements · ${pct}% of questions answered`),el('div',{class:'bar'},el('i',{style:`width:${pct}%`})));
   const link=(href,n,t,sc,done,ext)=>el('a',{href,class:cur===href?'on':'',target:ext?'_blank':null},el('span',{class:'n'},n),el('span',{},t),sc?el('span',{class:'sc'+(done?' done':'')},sc):null);
   s.append(link('../../','←','All courses'),link('#/home','⌂','Dashboard'));
-  let grp='';MODS.forEach(([id,t,g])=>{if(g!==grp){grp=g;s.append(el('h3',{},g))}const m=modScore(id);s.append(link('#/m/'+id,MLABEL(id),t,m.n?(m.complete?`${m.pct}%`:`${m.ans}/${m.n}`):'',m.complete))});
+  let grp='';MODS.forEach(([id,t,g])=>{if(g!==grp){grp=g;s.append(el('h3',{},g))}const m=modScore(id);s.append(link('#/m/'+id,MLABEL(id),t,m.n?(m.answeredAll?`${m.pct}%`:`${m.ans}/${m.n}`):'',m.complete))});
   s.append(el('h3',{},'Contract workshops'));LABS.forEach(([id,t])=>s.append(link('#/lab/'+id,'▸',t.replace(/^Lab \d+ · /,''),P.labs[id]||'',EDITION.isLabComplete(id,P.labs[id]))));
   s.append(el('h3',{},'Reference'));s.append(link('#/drill','↻','Flashcard drill'),link('podcast.html','♪','Podcast',null,0,1),link('handbook.html','▤','Handbook',null,0,1),link('cheatsheet.html','▤','Cheatsheet',null,0,1),link('docs/index.html','▤','Documents',null,0,1));
   s.append(el('h3',{},'Your progress'),el('div',{class:'mut',style:'font-size:12px;margin:0 8px'},'Stored in this browser only.'),el('div',{class:'tools'},
@@ -52,15 +60,23 @@ function wireNum(q){const id=q.dataset.id,ans=parseFloat(q.dataset.answer),tol=p
 let curMod=null;
 function updateFoot(){const f=$('#modfoot');if(!f||!curMod)return;const m=modScore(curMod);const i=MODS.findIndex(x=>x[0]===curMod);f.innerHTML='';
   const prog=$('#modprog');if(prog){prog.innerHTML='';prog.append(el('div',{class:'bar'},el('i',{style:`width:${m.n?100*m.ans/m.n:0}%`})),el('span',{},`${m.ans} of ${m.n} answered`+(m.ans?` · ${m.pct}% first try`:'')))}
-  const status=el('div',{class:'status'},el('div',{class:'k'},`${m.ans} / ${m.n}`),el('div',{class:'mut'},'questions answered'),m.complete?el('div',{class:m.pct>=80?'ok':'warn',style:'margin-top:6px;font-weight:600'},m.pct>=80?`Passed · ${m.pct}% first try`:`${m.pct}% first try · below the 80% pass mark. Re-read the sections you missed.`):el('div',{class:'mut',style:'margin-top:6px'},'Pass mark: 80% right first try'));
+  const status=el('div',{class:'status'},el('div',{class:'k'},`${m.ans} / ${m.n}`),el('div',{class:'mut'},'questions answered'),m.answeredAll?el('div',{class:m.complete?'ok':'warn',style:'margin-top:6px;font-weight:600'},m.complete?`Passed · ${m.pct}% first try`:`${m.pct}% first try · below the 80% pass mark. Re-read the sections you missed.`):el('div',{class:'mut',style:'margin-top:6px'},'Pass mark: 80% right first try'));
   if(curMod==='d00'){
     const gaps=[...new Set($$('.quiz,.num').filter(q=>P.items[q.dataset.id]?.first===false).map(q=>q.dataset.module))];
     status.replaceChildren(el('b',{},m.complete?'Diagnostic complete':'Diagnostic · no pass mark'),el('p',{},m.ans+' of '+m.n+' answered. Start with the modules linked below for any missed items.'));
     gaps.forEach(id=>{const row=MODS.find(m=>m[0]===id);if(row)status.append(el('p',{},el('a',{href:'#/m/'+id},row[1])))});
   }
-  if(m.n&&m.ans)status.append(el('button',{class:'sec',style:'margin-top:10px',onclick:()=>{if(confirm('Clear your answers for this module?')){for(const k of Object.keys(P.items))if(belongsToModule(k,curMod))delete P.items[k];saveP();route()}}},'Reset module'));
+  if(curMod==='x17' && m.answeredAll) {
+    const missed = new Set($$('.quiz,.num').filter(q=>P.items[q.dataset.id]?.first===false).map(q=>q.dataset.module));
+    if(missed.size) {
+      status.append(el('h3',{},'Review your missed topics'));
+      for(const [id,title] of MODS) if(missed.has(id)) status.append(el('p',{},el('a',{href:'#/m/'+id},title)));
+    }
+  }
+  if(m.n&&m.ans)status.append(el('button',{class:'sec',style:'margin-top:10px',onclick:()=>{if(confirm('Clear your answers for this module?')){for(const k of Object.keys(P.items))if(belongsToModule(k,curMod))delete P.items[k];saveP();route()}}},curMod==='x17'?'Retake exam':'Reset module'));
   const nav=el('div',{class:'pn'});const prev=MODS[i-1],next=MODS[i+1];
-  nav.append(prev?el('a',{href:'#/m/'+prev[0],class:'pv'},el('span',{},'← Previous'),el('b',{},prev[1])):el('span'),next?el('a',{href:'#/m/'+next[0],class:'nx'},el('span',{},'Next →'),el('b',{},next[1])):el('a',{href:'#/lab/extract',class:'nx'},el('span',{},'Next →'),el('b',{},'Contract workshops')));
+  const nextLab = LABS.find(([key])=>!EDITION.isLabComplete(key,P.labs[key]));
+  nav.append(prev?el('a',{href:'#/m/'+prev[0],class:'pv'},el('span',{},'← Previous'),el('b',{},prev[1])):el('span'),next?el('a',{href:'#/m/'+next[0],class:'nx'},el('span',{},'Next →'),el('b',{},next[1])):el('a',{href:nextLab?'#/lab/'+nextLab[0]:'#/lab/supplier',class:'nx'},el('span',{},nextLab?'Next workshop →':'Review →'),el('b',{},nextLab?nextLab[1].split(' · ')[1]:'Your supplier memo')));
   f.append(status,nav)}
 
 let tocObs=null;
