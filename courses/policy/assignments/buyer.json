@@ -1,0 +1,93 @@
+{
+  "title": "Decide whether to bid for an evaluation",
+  "brief": "Reconstruct a bid decision as at 8 August 2023. The public buyer is India’s Development Monitoring and Evaluation Office (DMEO). It invited proposals for an evaluation of the Council of Scientific and Industrial Research (CSIR) capacity-building and human-resource development scheme. Your fictional client is a private research firm bidding alone. For this exercise, its eligibility checks are complete and it has the staff to do the work. Its board will release the bid only if finance can cover the initial work without an advance. Treasury currently assumes cash on signing, and the delivery team has priced the June timetable. This historical file supports a classroom decision. The firm, its finances and the later review packet are invented.",
+  "minutes": 75,
+  "sources": [
+    {
+      "title": "DMEO request for proposal · 26 June 2023",
+      "url": "https://dmeo.gov.in/sites/default/files/2023-06/CSIR-RFPfinal.pdf",
+      "local": "docs/files/buyer-csir-evaluation-rfp.pdf",
+      "locator": "Schedule 1, terms of reference §§2–3 (pp. 43–44), §§6–7 (p. 47) and §9 (p. 49). Schedule 2, agreement §6.3 (pp. 70–71) and annex 6 (p. 80).",
+      "why": "Start with the evaluation objective, baseline payment schedule and review obligations. A request for proposal is the buyer’s invitation to compete. Its terms of reference specify the work the selected firm must deliver."
+    },
+    {
+      "title": "DMEO Corrigendum I · 7 August 2023",
+      "url": "https://dmeo.gov.in/sites/default/files/2023-08/CorrigI.pdf",
+      "local": "docs/files/buyer-csir-corrigendum-i.pdf",
+      "locator": "Amendments 1 (PDF p. 1), 4 (pp. 2–3), 8 (pp. 3–4), 9 (p. 4) and 15–16 (p. 5). In the attached responses, compare question 26 with DMEO’s reply.",
+      "why": "Read the underlining and strikethrough in the PDF. Some changes apply to a specified class of bidder. The responses table also reproduces bidders’ requests, which can differ from what DMEO adopted."
+    }
+  ],
+  "reading": [
+    {
+      "heading": "What the buyer is purchasing",
+      "text": "Start at Schedule 1 §2. A count of fellowships records an activity. The buyer also wants evidence about what support achieved and how the scheme works. Find a study objective and trace it to a respondent group, a method and a deliverable in §§3–5. During the bid decision, price the research and quality checks as well as the time to produce reports."
+    },
+    {
+      "heading": "Worked reading · the price used for comparison",
+      "text": "Turn to corrigendum item 16, PDF page 5. In the financial proposal note the buyer added wording that excludes goods and services tax (GST) from the price used in financial evaluation. If a fictional worksheet shows ₹12 lakh in fees and ₹2 lakh in GST, use ₹12 lakh on that comparison line. The sentence identifies how offers are evaluated. It does not establish an exemption from tax or settle invoice treatment. A lakh is 100,000 rupees."
+    },
+    {
+      "heading": "Mark up a working copy",
+      "text": "Build a two-column sheet for the original and amended terms. For each changed condition record who qualifies, the triggering event and the action it changes. Read attachments headed as responses from left to right: a bidder can request a ten-percent advance while the buyer’s answer reserves the advance to another category. Record the actual position for this private client before designing a cash forecast."
+    }
+  ],
+  "tasks": [
+    {
+      "prompt": "Advise the private firm’s board whether to release its bid. Use both documents. Address the cash assumption, the old timeline, the filing deadline and the decision that would permit bidding.",
+      "format": "An internal bid decision of 100–150 words with a named owner for each outstanding condition.",
+      "model": "Hold bid release. The firm satisfies the assumed eligibility checks, but its cash plan relies on a signing advance. Agreement §6.3(a) and corrigendum item 4, reinforced by the reply to question 26, reserve the new advance arrangement to government-owned academic institutions. Our first scheduled 20% follows approval of the inception report. Corrigendum item 1 replaces the day-120 finish with a six-month study and requires inception within 30 days of signing. Delivery should re-price the team and weekly programme. Treasury must confirm it can cover work through approval and payment. Release only after both sign-offs and within the corrected 21 August 2023, 14:00 deadline under item 9. If funding remains unavailable by then, decline.",
+      "criteria": [
+        "Applies the correct bidder category and identifies the original clause plus the limited amendment.",
+        "Links the six-month commitment, the revised inception period and the corrected bid deadline to a real decision.",
+        "Makes the conditional bid/no-bid recommendation explicit and assigns cash and delivery checks."
+      ]
+    },
+    {
+      "prompt": "Switch to the buyer’s review desk. A fictional mid-term packet claims 37% of the agreed sample, supplies unlabelled preliminary charts, and contains no training or pilot summary and no presentation. The consultant requests milestone approval. Write the disposition and a reproducible acceptance test.",
+      "format": "A review record with finding, source, remedy and evidence required for approval. Distinguish source requirements from the review method you propose.",
+      "model": "Return the packet for completion and defer KD2 approval. Corrigendum item 8(b) requires the mid-term report and presentation to cover at least 40% of the sample. The submitted figure is three percentage points below that threshold. Request a reconciled sample count against the agreed plan, a report and presentation showing the methods and preliminary findings, and evidence of training, pilot work, challenges and mitigation. Our proposed test is to reconcile the numerator and denominator, trace one chart to its data and verify that the missing material is present. Under Schedule 1 §9(c) arrange discussion with the working group. The buyer records its approval decision separately. The private firm’s KD2 is 20% on approval under annex 6.",
+      "criteria": [
+        "Identifies the specific coverage gap, missing deliverables and the relevant changed provision.",
+        "Sets verifiable conditions that distinguish contractual requirements from a suggested review technique.",
+        "Connects working-group review and buyer approval to KD2 and the right payment schedule."
+      ]
+    },
+    {
+      "prompt": "Write to the fictional client’s finance director. Their forecast books a signing advance and starts the payment clock when the firm emails its inception report. Explain how to rebuild it and what still depends on the buyer.",
+      "format": "A client note of up to 130 words, including the cash profile and the supporting documents finance should retain.",
+      "model": "Please remove the signing receipt. Under agreement §6.3(a), annex 6 and corrigendum item 4, our private firm should forecast 20% for approved inception, 20% for approved mid-term, 30% for approved draft and 30% for approved final work. Model buyer review before each receipt. Item 15 amends §6.3(c) to 45 days after the authority receives a duly completed bill with its particulars. Report delivery alone cannot start that clock. Keep the approval, bill, supporting particulars and evidence of receipt together. Section 6.3(b) limits payment to undisputed amounts and links stages to satisfactory completion. Model a delayed-approval case before committing fieldwork funds. For final payment also review the final-statement and acceptance procedure in §6.3(d).",
+      "criteria": [
+        "Uses the private bidder’s four-stage payment profile and excludes the category-specific advance.",
+        "Identifies receipt of a duly completed bill as the 45-day trigger and keeps approval and submission distinct.",
+        "Gives finance an evidence trail and flags the effect of review or dispute on cash timing."
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Under corrigendum item 1(i), within how many days of contract signing must the inception report be submitted? Enter the whole number only.",
+      "answers": [
+        "30"
+      ],
+      "hint": "Read the added text below the crossed-out timeline on page 1.",
+      "explanation": "Item 1(i) sets 30 days from contract signature. The original 21-day entry is struck through."
+    },
+    {
+      "prompt": "Under corrigendum item 8(b), what is the minimum percentage of the sample the mid-term work must cover? Enter the whole number without a percent sign.",
+      "answers": [
+        "40"
+      ],
+      "hint": "Read the underlined description of the mid-term report and presentation on PDF page 3.",
+      "explanation": "Item 8(b) specifies a minimum of 40% of the sample. This is a coverage requirement, distinct from the payment percentage."
+    },
+    {
+      "prompt": "Under corrigendum item 15, how many days after receipt of a duly completed bill with the necessary particulars does amended agreement §6.3(c) specify? Enter the whole number only.",
+      "answers": [
+        "45"
+      ],
+      "hint": "On PDF page 5, separate the deleted number from the number inserted before the words in brackets.",
+      "explanation": "Item 15 replaces 60 days with 45. The triggering event is the authority’s receipt of the completed bill with its particulars."
+    }
+  ]
+}

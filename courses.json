@@ -34,5 +34,16 @@
     "modules": 16,
     "hours": "18–24h study + 4h 42m audio",
     "cover": "courses/commercial/assets/workbench.webp"
+  },
+  {
+    "id": "policy",
+    "title": "Advising on public policy",
+    "subtitle": "Policy law and regulatory practice in India",
+    "description": "Read a public notice, test who it affects, draft a consultation response and defend a decision when the evidence changes.",
+    "path": "courses/policy/",
+    "status": "live",
+    "modules": 12,
+    "hours": "15–20h estimated study and practice",
+    "cover": "courses/policy/assets/gazette.webp"
   }
 ]

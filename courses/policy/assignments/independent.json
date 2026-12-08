@@ -1,0 +1,79 @@
+{
+  "title": "Research a reading room’s admission charge",
+  "brief": "A fictional public reading room receives state funding. Its operator wants to print “Admission ₹20 per visit” on its opening notice. The charge would apply to everyone who enters, including a visitor who reads on site and borrows nothing. The printer needs final copy at 4 pm today. The funding agreement, appointment of the operator and any approved fee schedule have yet to reach your desk. Choose one Indian state outside Karnataka and research the law and institutional arrangements yourself as of today. Advise the operator whether to print, revise or hold the charge wording. A justified unresolved finding can earn full marks.",
+  "minutes": 45,
+  "sources": [
+    {
+      "title": "Integrated Government Online Directory • state governments",
+      "url": "https://igod.gov.in/sg/states",
+      "locator": "Choose a state. Follow its official portal and look for the department or authority responsible for libraries, culture or education.",
+      "why": "Find the institution and publisher whose official records you need. Keep the link to the underlying record you actually read."
+    },
+    {
+      "title": "India Code • legislative repository",
+      "url": "https://indiacode.gov.in/",
+      "locator": "Search for the state and public libraries, library authority or the title identified on the relevant department's site.",
+      "why": "Find candidate legislation and record its title, territorial application, version and any provision requiring further instruments. Also check the state publisher for updates."
+    },
+    {
+      "title": "Government of India • eGazette",
+      "url": "https://egazette.gov.in/",
+      "locator": "Start at Government Gazettes and State Gazettes. Follow the relevant state publisher or use the state government's own link.",
+      "why": "Look for the instrument, issue number and date supporting the proposed charge or its approval. Note the period and language the archive actually covers."
+    }
+  ],
+  "reading": [
+    {
+      "heading": "Work within the source record",
+      "text": "Spend about ten minutes establishing the operator hypothesis and finding sources, twenty minutes testing authority, and fifteen minutes writing the decision. You may narrow a difficult search to one named class of institution. Mark the assumption explicitly and explain how to confirm it for this fictional room. State support alone leaves ownership, control, the terms of funding and authority to charge unresolved."
+    },
+    {
+      "heading": "What constitutes a bounded missing record?",
+      "text": "A useful entry names the specific document sought, the publisher and collection checked, the dates and search terms covered, any language limitation, and the person who might hold the original. Distinguish an index entry from a document you opened. Report the search you actually performed, even if your result is incomplete. Use the contacts you would approach in a live matter as a proposed next step."
+    },
+    {
+      "heading": "Score the work",
+      "text": "Use the five dimensions below to give the portfolio a score out of ten. A passing portfolio earns eight points and earns at least one point each for sources and legal authority. Both a decision to print and a decision to hold need reasons. Give zero for authority if the conclusion relies on a citation you cannot verify or treats an unsuccessful search as permission. A finding of insufficient evidence earns full credit if the search, reasoning and client instruction warrant it."
+    }
+  ],
+  "tasks": [
+    {
+      "prompt": "Frame the client and find the source trail. Choose the state, give your research date, describe the operator and control arrangements you will assume for the analysis, and specify what the printer will do with your answer. Search at least two relevant official collections and record what you actually found.",
+      "format": "A four-line scope note followed by a source register. Include publisher, direct link or document identifier, version or date, locator, search limits and the proposition each item supports.",
+      "model": "A reviewer should be able to start with your chosen state and reproduce your search. The transaction to analyse is payment for crossing the threshold to read. State whether you have assumed a room directly managed by a public library authority or another operating arrangement, and identify the appointment or operating agreement that would confirm it. For every item used, capture the official text and pinpoint or mark the result as an index-only lead. Where an original remains unavailable, record the search time, exact query and next publisher to check. Supply only citations you personally verified.",
+      "criteria": [
+        "States a definite jurisdiction, date, operator assumption, charge and decision deadline.",
+        "Provides a reproducible search in two official collections and precise locators for original material found.",
+        "Keeps supplied client facts, unconfirmed operator details and research findings distinguishable."
+      ]
+    },
+    {
+      "prompt": "Construct the authority ledger. Test whether your institution falls within the material you found, whether an admission charge is covered, which body can make or approve it, and what evidence would establish that the price and notice apply here. Test at least one alternative interpretation. If no dedicated libraries Act turns up, follow the operator's actual legal or administrative basis as far as the evidence permits.",
+      "format": "Four ledger rows: institution and territory, type of charge, decision maker and procedure, and current instrument or missing record. For each give the source, inference, limit and verification step.",
+      "model": "An institution row can resolve the geographic scope while leaving control unproven. A charge row should distinguish entry, membership, borrowing, a refundable deposit and a charge for an optional service where the source uses those distinctions. A procedure row should identify whether the text delegates authority and whether a further vote, sanction, instrument or publication is required. Record those steps only where your sources support them. If a primary text points to local instruments and you cannot obtain the one for this operator, identify the exact outstanding link and the consequence for today's proposed wording. A fee schedule from another facility can suggest a search term. Its application here requires separate evidence.",
+      "criteria": [
+        "Follows authority from a source and actor to this operator and this mandatory entry charge.",
+        "Distinguishes a general power from a valid exercise of it and checks the status of the record relied on.",
+        "Tests one plausible competing reading or institution type and says what evidence resolves the difference."
+      ]
+    },
+    {
+      "prompt": "Give the communications lead a print instruction by 4 pm. Recommend one disposition, draft the sentence the operator can use now and name the event that would change the advice. Address the colleague who suggests relabelling the mandatory payment a “service contribution”.",
+      "format": "A client note of up to 250 words. Include the proposed public copy, source pinpoints, any decisive gap, the owner of the next step and a review trigger.",
+      "model": "One defensible response to an incomplete file is to hold the charge line and release verified opening hours and contact details. Ask the operator's secretary for the applicable approved instrument and the record connecting this room to it. Give counsel the source trail before the next printing decision. A new label leaves the same mandatory transaction to analyse. If your evidence instead establishes a valid price for this room, show the exact source and conditions and give the printer accurate wording. If it establishes a prohibition, explain the practical revision. The facts you verify in your chosen state determine which response deserves support.",
+      "criteria": [
+        "Issues a usable print, revise or hold instruction with copy appropriate to the evidence.",
+        "Connects the recommendation and any conditions to the learner's actual sources and client facts.",
+        "Addresses relabelling, names the follow-up owner and specifies the evidence needed to reconsider."
+      ]
+    }
+  ],
+  "checks": [],
+  "scoreGuide": [
+    "Scope. 0 = no identifiable transaction or state. 1 = state and charge identified, with operator or decision unclear. 2 = state, date, operator assumption, mandatory entry charge and print decision are explicit.",
+    "Sources. 0 = no traceable official material or search. 1 = official material identified but the search or decisive pinpoint is difficult to reproduce. 2 = two official collections checked, direct locators for records read, version and search limits recorded, and missing originals identified.",
+    "Authority. 0 = unsupported conclusion about power or applicability. 1 = a relevant rule or authority is identified but a necessary link is overlooked. 2 = territory, institutional coverage, type of charge, competent body and any required approval or missing link are analysed against sources.",
+    "Judgement. 0 = no decision or an instruction contrary to the evidence. 1 = a plausible choice with little treatment of contrary evidence. 2 = a defensible disposition with a reasoned answer to an alternative reading, the relabelling suggestion and any decisive uncertainty.",
+    "Delivery. 0 = the printer has no usable instruction. 1 = clear instruction but vague next step or public wording. 2 = usable public copy, a named owner for any remaining check and a specific document or event that can reopen the decision."
+  ]
+}

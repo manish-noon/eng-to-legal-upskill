@@ -8,6 +8,7 @@ Static, self-paced courses that teach legal practice to engineers. No backend: e
 | Calling the Deal: private M&A from zero | `courses/ma/` | 16 modules + diagnostic + final exam, 7 labs on 22 real SEC-filed share purchase agreements, 17-episode podcast (5h 13m), handbook, cheatsheet |
 | Clearing the aircraft deal | `courses/aviation/` | 16 modules + diagnostic + final exam, 10 labs, 21 filed exhibits, [17-episode podcast](courses/aviation/podcast.html) (4h 53m), flashcards, handbook and cheatsheet |
 | Working the commercial contract | `courses/commercial/` | MSAs and related agreements from first principles, 16 modules, diagnostic, final exam, nine workshops, 22 public model and procurement readings, two signed MSAs, 17 podcast episodes, flashcards and printable references |
+| Advising on public policy | [courses/policy/](courses/policy/) | India-first policy law, 12 modules, diagnostic and final exam, six introductory workshops, five field assignments using original records and independent state-law research, decision memo, flashcards and printable references |
 
 ## Layout
 ```

@@ -1,0 +1,97 @@
+{
+  "title": "Respond to a telecom consultation",
+  "brief": "Reconstruct a closed 2024 Indian consultation using the archived paper and a published industry response. You will write an internal counter-comment for practice before opening the later decision. You advise a fictional cooperative that runs shared community telephone desks. It wants members to be able to buy calls and text messages without mobile data, while keeping bundled plans available to people who use mobile internet. Its eight volunteer desk coordinators report difficulty explaining package choices. The cooperative has neither national usage data nor authority to speak for unaffiliated subscribers. Prepare its position, then open the later decision and advise the coordinators what changed.",
+  "minutes": 60,
+  "sources": [
+    {
+      "title": "TRAI consultation paper on telecom consumer protection, 26 July 2024",
+      "url": "https://trai.gov.in/sites/default/files/2024-09/CP_26072024_0.pdf",
+      "local": "docs/files/consult-paper.pdf",
+      "locator": "PDF pp. 5–8, §§1.3, 2.2–2.3. PDF p. 11, chapter 3, Q2–Q4.",
+      "why": "The regulator sets the questions, describes the then-existing framework and explains its evidence. Use chapter 3 for the consolidated numbering."
+    },
+    {
+      "title": "Cellular Operators Association of India response",
+      "url": "https://trai.gov.in/sites/default/files/2024-11/COAI_19082024.pdf",
+      "local": "docs/files/consult-submission.pdf",
+      "locator": "PDF pp. 2–3, Q2(a), (f)–(g). PDF pp. 3–4, combined Q3/Q4(c)–(e).",
+      "why": "A public industry respondent supplies a reasoned objection and a separate proposal on voucher validity. Its claims retain their status as a participant’s evidence."
+    },
+    {
+      "title": "TRAI Twelfth Amendment and explanatory memorandum, 23 December 2024",
+      "url": "https://www.trai.gov.in/sites/default/files/2024-12/Regulation_12th_23122024_0.pdf",
+      "local": "docs/files/consult-regulation.pdf",
+      "fromTask": 3,
+      "locator": "PDF p. 1, regs. 1(2), 2 and 3(c)(i)–(ii). PDF pp. 4–6, memorandum C.1 and C.2.",
+      "why": "The numbered amending provisions establish the historical text. The memorandum records positions and gives the authority’s reasons."
+    }
+  ],
+  "reading": [
+    {
+      "heading": "Work the file in two stages",
+      "text": "Use the July paper and the respondent’s submission for your first two pieces of work. Treat the cooperative’s eight volunteers as a source of service observations only. Keep a short record of any other evidence you would ask for. Once the final instrument appears, write a new note while preserving the recommendation you made with the earlier information."
+    },
+    {
+      "heading": "Worked reading · An example from another country",
+      "text": "At consultation §2.2.4, underline the subjects of the sentences about offers in other countries. They are commercial providers. Record one example as evidence that an offer of that type existed as described when TRAI wrote. To claim a foreign legal requirement, a lawyer would need the applicable legal instrument. To predict Indian demand, the cooperative would need relevant Indian evidence. Neither follows from the example by itself."
+    }
+  ],
+  "tasks": [
+    {
+      "prompt": "The cooperative’s chair asks, “What exactly is TRAI deciding, and which objection should we expect from providers?” Prepare a file note using the July paper and the published COAI response. Separate the decision about service mix from the decision about duration.",
+      "format": "Three rows, one each for the service-choice question, the duration question and the strongest objection. Give a pinpoint, author and evidence limitation in each row.",
+      "model": "Service choice. TRAI, ch. 3 Q2 and §2.2.3, invites reasons for separate service configurations. It has not made a rule through this question. Duration. TRAI, ch. 3 Q3–Q4 and §2.3, asks about extending maximum validity and who might benefit. Neither question says every voucher must have the same term. Objection. COAI Q2(a), (f)–(g) argues that even a small data allowance can enable online transactions and inclusion. This is the association’s position. Its Q3/Q4(e) separately favours leaving validity to market choice. The consultation and submission do not establish the cooperative’s members’ willingness to pay.",
+      "criteria": [
+        "Distinguish the two decisions and locate both in the consolidated questions.",
+        "Attribute the objection to COAI and describe its mechanism fairly.",
+        "Identify a decision-relevant fact the material cannot establish."
+      ]
+    },
+    {
+      "prompt": "The chair asks, “What should we submit on Q2 and Q3? Some members want a simple plan. Others need data.” Draft the cooperative’s counter-comment on the published industry position for approval. Include a practical proposal, a credible alternative and an evidence request. Work as if the final decision were still unknown.",
+      "format": "Write 120–180 words addressed to TRAI. Use Q2 and Q3 headings and cite at least one passage from each available document.",
+      "model": "Q2. We recommend requiring each provider to make a voice-and-text-only voucher available alongside existing bundles. Eight volunteer desk coordinators reported difficulty explaining the choices. Their observations identify a service problem that warrants examination. They cannot tell us how common the problem is. COAI Q2(f)–(g) argues that a small data allowance preserves access to online services. Subscribers could continue to choose that allowance. We suggest testing whether buyers can identify the difference and compare the full price at the point of sale. Q3. TRAI §2.3.2 reports concerns about frequent recharges. Allow longer validity while retaining shorter options for people who prefer smaller upfront payments. If the case for a mandate remains uncertain, invite providers to trial clearly labelled choices and report uptake, prices and complaints by channel. We seek no particular national price or uniform duration on this record. For a live filing, obtain sign-off, check the latest deadline and designated route, and retain the submitted version and proof of receipt. This reconstruction ends with an internal draft.",
+      "criteria": [
+        "State a definite request for each question and keep shorter terms and bundles available in the analysis.",
+        "Address the provider’s argument and identify the limits of volunteer evidence.",
+        "Give an alternative and an observable piece of evidence that could change the recommendation."
+      ]
+    },
+    {
+      "prompt": "December file. The chair asks, “Did providers have to offer a separate voucher? Does it have to last a full year? Can we say our submission changed the rule?” Advise the desk coordinators using the final text and compare it with the position you wrote earlier.",
+      "format": "Write a four-line decision record covering offer, duration, timing and attribution. Finish with one verification action before giving advice today.",
+      "model": "Offer. Regulation 3(c)(ii) added a duty to offer at least one special tariff voucher restricted to voice and SMS. The memorandum at C.1.5 explains why other bundles could continue. Duration. The final 365-day limit is a ceiling. Shorter durations remain possible, as C.2.2 confirms. Timing. Regulation 1(2) measures commencement from Gazette publication. Verify that publication record before calculating an exact calendar date. Attribution. The additional choice is consistent with the example comment, while COAI Q2(g) argued against it. The memorandum records multiple inputs. Agreement on wording would not prove who caused the outcome, and the cooperative’s training comment was never filed. For advice today, retrieve the operative consolidated text and any subsequent amendments.",
+      "criteria": [
+        "Cite the operative provision separately from the memorandum’s reasoning.",
+        "Separate the minimum count, maximum term and commencement trigger.",
+        "Compare the result with your actual proposal, preserve the historical date, and avoid attributing causation."
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "In the July paper’s instructions on PDF page 2, what was the originally requested date for counter-comments? Enter YYYY-MM-DD.",
+      "answers": [
+        "2024-08-23"
+      ],
+      "hint": "Read the front matter and use the second date. This asks about the invitation as issued.",
+      "explanation": "The July invitation requested replies to comments by 23 August 2024. Its separate initial comment date was 16 August."
+    },
+    {
+      "prompt": "In the COAI submission, paragraph (e) of the combined Q3/Q4 answer states the existing validity restriction it wanted relaxed. Enter the number of days, digits only.",
+      "answers": [
+        "90"
+      ],
+      "hint": "Use the respondent’s combined answer near the top of PDF page 4.",
+      "explanation": "COAI describes the 90-day restriction in Q3/Q4(e) while arguing for provider discretion over validity."
+    },
+    {
+      "prompt": "In the final text, how many days after Gazette publication does regulation 1(2) specify for commencement? Enter digits only.",
+      "answers": [
+        "30"
+      ],
+      "hint": "Read the commencement provision on PDF page 1, before the amending instructions.",
+      "explanation": "Regulation 1(2) ties commencement to thirty days after publication in the Official Gazette. The notification’s date alone does not prove the publication date."
+    }
+  ]
+}
