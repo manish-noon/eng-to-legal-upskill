@@ -1,0 +1,21 @@
+# Curriculum and evidence
+
+Research date: 4 December 2026. The readings below support the structure and historical examples. Lesson links identify the provisions and passages learners should check. The course uses no provider market-share figures, staffing benchmarks or commercial fee assumptions.
+
+| Evidence | What it establishes | Application |
+|---|---|---|
+| [National Law School of India University, MPP curriculum](https://www.nls.ac.in/programme/master-of-public-policy/) | Its modules combine legal reading, constitutional foundations, institutions, economics, fieldwork, evaluation and communication. | The sequence moves from authority and scope to evidence, drafting, implementation and revision. |
+| [Harvard Kennedy School, Policy Analysis Exercise](https://www.hks.harvard.edu/educational-programs/masters-programs/master-public-policy/policy-analysis-exercise) | A client problem anchors the research design, option appraisal and recommendation. | Each workshop has a decision maker, a file and a written deliverable. |
+| [OECD, Regulatory Impact Assessment](https://www.oecd.org/en/publications/regulatory-impact-assessment_7a9638cb-en/full-report/component-5.html) and [citizen participation guidelines](https://www.oecd.org/en/publications/oecd-guidelines-for-citizen-participation-processes_f765caf6-en.html) | Methods for defining a problem, assessing alternatives and hearing from affected people. | Used as analytical guidance across jurisdictions. |
+| [UK Treasury, Green Book](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026) | UK appraisal guidance considers distribution, options, uncertainty and unmonetised outcomes. | A comparative method for policy analysis. |
+| [TRAI consultation on rating properties](https://trai.gov.in/sites/default/files/2026-02/CP_27022026_0.pdf) and [2026 amending regulations](https://trai.gov.in/sites/default/files/2026-05/Regulation_14052026.pdf) | Amending reg 1(2) sets commencement at 13 May 2026. Reg 6(c) inserts stages in principal reg 10(3). Explanatory memorandum 2.1–2.5 recounts the consultation. | Source-reading workshop. The client file is invented. The cover is a crop of the official Gazette’s English notification, p 21. |
+| [DMEO procurement toolkit](https://www.dmeo.gov.in/en/resources/toolkits) and [empanelment RFP](https://dmeo.gov.in/sites/default/files/2022-03/RfpMeEmpanelment.pdf) | A public buyer describes commissioning evaluation, defining project-specific terms, reviewing outputs and monitoring execution. | Acceptance criteria, peer review and use of research suppliers. The illustrated milestones and budgets are fictional. |
+| [Trilegal, policy advisory](https://trilegal.com/expertises/policy-advisory/) | A provider describes drafting, commentary, consultation and reform work. | Examples of services offered. The page does not measure client demand. |
+| [PolicyIndex](https://policyindex.ai/) | The public site lists gazette and policy discovery, regulatory roundups and executive briefs. | One source for the distinction between buying a signal, commissioning analysis and retaining responsibility for legal judgment. Coverage and service performance were not independently tested. |
+| [Lok Sabha, questions](https://sansad.in/ls/questions/questions) and [committees](https://sansad.in/ls/committee/introduction) | Official channels for parliamentary business and scrutiny. | Add parliamentary work to a source map and trace a recommendation to any implementing decision. |
+
+The statutory and judicial examples are dated readings. To advise on a live matter, retrieve the current consolidated text and later orders, determine who is bound, and obtain the relevant client facts. Numeric inputs in exercises are teaching assumptions except where a specific official instrument is expressly named.
+
+## Source files for applied work
+
+The archived regulator paper, stakeholder response, final instrument, judgment, statute and procurement documents are catalogued in [source-files.json](source-files.json) with their official publisher URLs and SHA-256 digests. The case dates bound the historical analysis. The independent reading-room commission instead asks the learner to discover and check state-specific sources on the date of study.

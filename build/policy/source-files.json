@@ -1,0 +1,65 @@
+[
+  {
+    "assignment": "bulletin",
+    "publisher_url": "https://www.trai.gov.in/sites/default/files/2026-02/PR_No.27of2026.pdf",
+    "file": "docs/files/connectivity-notice.pdf",
+    "pages": 2,
+    "sha256": "99ecf69dbc51c304bd842bb2c8acaa075ead8a734b92954e9485d273fc12a3e5"
+  },
+  {
+    "assignment": "bulletin",
+    "publisher_url": "https://trai.gov.in/sites/default/files/2026-05/Regulation_14052026.pdf",
+    "file": "docs/files/connectivity-amendment.pdf",
+    "pages": 37,
+    "sha256": "b0f40b4ecea3e1ccbc0ba3e519cd657136abf8acad157a0e97e7df7727e96325"
+  },
+  {
+    "assignment": "buyer",
+    "publisher_url": "https://dmeo.gov.in/sites/default/files/2023-06/CSIR-RFPfinal.pdf",
+    "file": "docs/files/buyer-csir-evaluation-rfp.pdf",
+    "pages": 112,
+    "sha256": "442b5b8d82853a225511b37170acb63bb07f617b2a66b9cc066fe79c96915d07"
+  },
+  {
+    "assignment": "buyer",
+    "publisher_url": "https://dmeo.gov.in/sites/default/files/2023-08/CorrigI.pdf",
+    "file": "docs/files/buyer-csir-corrigendum-i.pdf",
+    "pages": 40,
+    "sha256": "07a8c6a2c2ac4f5d2255ea713c74dec137afaa3db62cf720a3a19d6c57e81b49"
+  },
+  {
+    "assignment": "consultation",
+    "publisher_url": "https://trai.gov.in/sites/default/files/2024-09/CP_26072024_0.pdf",
+    "file": "docs/files/consult-paper.pdf",
+    "pages": 12,
+    "sha256": "811f5469851744e375b70aeb21734660e2e26b3a42e58b2538eb5cc1dbee1da9"
+  },
+  {
+    "assignment": "consultation",
+    "publisher_url": "https://trai.gov.in/sites/default/files/2024-11/COAI_19082024.pdf",
+    "file": "docs/files/consult-submission.pdf",
+    "pages": 5,
+    "sha256": "1fdce6b734913ff71506685b101578d91fa788c6bc69059c0dbcb5ac24c15471"
+  },
+  {
+    "assignment": "consultation",
+    "publisher_url": "https://www.trai.gov.in/sites/default/files/2024-12/Regulation_12th_23122024_0.pdf",
+    "file": "docs/files/consult-regulation.pdf",
+    "pages": 7,
+    "sha256": "043615de1994da41d24f353e124779beeff6c9f0512b9599a0e15169ebee4308"
+  },
+  {
+    "assignment": "court",
+    "publisher_url": "https://api.sci.gov.in/supremecourt/2005/9321/9321_2005_1_1503_56986_Judgement_08-Nov-2024.pdf#page=48",
+    "file": "docs/files/court-judgment.pdf",
+    "pages": 51,
+    "sha256": "95ef5cb593a73db7b0ad2ab28b679d5c9f1815c2fd8407374593dde40dd2f644"
+  },
+  {
+    "assignment": "court",
+    "publisher_url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/10/202310161053958942.pdf#page=15",
+    "file": "docs/files/court-act.pdf",
+    "pages": 35,
+    "sha256": "13b9a7f006e04341600d974b1323e005e0f234582503c136e834c05635c51e93"
+  }
+]

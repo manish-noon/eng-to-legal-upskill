@@ -26,7 +26,7 @@ function showHome(section) {
     ? LABS.find(([key])=>!EDITION.isLabComplete(key,P.labs[key])) : null;
   const [id,lesson,part] = next || MODS[MODS.length-1];
   const title = workshop ? workshop[1].split(' · ')[1] : lesson;
-  const group = workshop ? 'Contract workshops' : part;
+  const group = workshop ? (EDITION.workshopGroup || 'Contract workshops') : part;
   const href = workshop ? '#/lab/'+workshop[0] : '#/m/'+id;
   let action = 'Review';
   if (workshop) action = P.labs[workshop[0]] ? 'Resume' : 'Start';

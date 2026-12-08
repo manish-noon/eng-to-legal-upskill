@@ -1,0 +1,86 @@
+{
+  "title": "Turn a Supreme Court judgment into a client action tracker",
+  "brief": "It is 11 November 2024. A fictional charitable science centre runs an existing public exhibition hall and is preparing a new annex. Its director has authority to fund an access review. She cannot issue a building completion certificate. Visitors have reported that the ticket counter is hard to reach. The annex contractor wants to announce an opening date. The centre has supplied neither approved plans nor a completion certificate. A colleague says the Supreme Court has given every building three months to comply. At 3 pm the director wants a correction she can circulate, a decision on the announcement and a list of actions that can begin today. Work from the two historical originals below. The case file ends on 11 November 2024.",
+  "minutes": 60,
+  "sources": [
+    {
+      "title": "Supreme Court of India • Rajive Raturi v Union of India, 2024 INSC 858",
+      "url": "https://api.sci.gov.in/supremecourt/2005/9321/9321_2005_1_1503_56986_Judgement_08-Nov-2024.pdf#page=48",
+      "local": "docs/files/court-judgment.pdf#page=48",
+      "locator": "PDF p. 3, para. 1 for context. PDF pp. 48–51, paras. 75–81 for the holding, directions and return date.",
+      "why": "The conclusion runs over four pages. Carry the unfinished sentence at the bottom of page 48 onto page 49 before interpreting the rulemaking direction."
+    },
+    {
+      "title": "Gazette of India • Rights of Persons with Disabilities Act, 2016, as enacted",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/10/202310161053958942.pdf#page=15",
+      "local": "docs/files/court-act.pdf#page=15",
+      "locator": "PDF p. 3, s. 2(w) for public buildings. PDF pp. 15–16, ss. 40, 44, 45 and 46 for the statutory roles and triggers.",
+      "why": "Use the enacted provisions to identify the separate questions about an existing public building, a new building and the service it provides. Record further instruments needed for a site opinion."
+    }
+  ],
+  "reading": [
+    {
+      "heading": "Worked micro-reading • the status of an expert report",
+      "text": "Open judgment paragraph 1 on PDF page 3. Earlier directions to governments had produced limited progress. The Court commissioned NALSAR's Centre for Disability Studies to examine conditions and suggest improvements. Record the source as a court account of an expert's assignment. To attribute an expert proposal to the Court, trace it forward to the passage where the Court adopted it or directed consideration. A recommendation in an expert report and a direction made on it have different authors and effects."
+    },
+    {
+      "heading": "Create a dated file",
+      "text": "Keep separate columns for what the judgment decided, who was directed to act, and what your fictional client can decide. An instruction to investigate a barrier is a service decision. A conclusion about permission to occupy requires the legal and site records relevant to that permission. State what each citation establishes. The two originals alone cannot supply the annex drawings, applicable sector rules, subsequent filings or the facts of any later hearing."
+    }
+  ],
+  "tasks": [
+    {
+      "prompt": "Reconstruct the operative order. Write five rows covering the finding in paragraph 75, the time-bound and continuing parts of paragraph 76, the contingent implementation direction in paragraph 77, and the separate reporting event in paragraph 81. Cross-check the rulemaking role against section 40. Identify who decides what, and when.",
+      "format": "Five-row order sheet. In each row give a pinpoint, actor, action or finding, and trigger or qualification.",
+      "model": "¶75 | Court | Rule 15(1) in the version examined exceeded the statutory scheme because it failed to establish an enforceable minimum | finding about that rule.\n¶76 and s. 40 | Union Government | draw up binding rules within three months of the judgment of 8 November 2024 | consult stakeholders, involve NALSAR-CDS and observe the statute's consultation role for the Chief Commissioner.\n¶76, pp. 48–49 | actors already carrying out the accessibility work | keep making progress under the existing standards and towards the campaign targets | ongoing during the rulemaking exercise.\n¶77 | Union, States and Union Territories | give effect to the statutory consequences cited there for non-compliance | the Court ties this direction to prescription of the mandatory rules.\n¶81 | Union Government | report compliance to the Court | 7 March 2025 was the date fixed for the adjourned proceedings. It is a future event in this historical file.",
+      "criteria": [
+        "Identifies the particular rule and explains the problem the Court found.",
+        "Assigns the three-month rulemaking task to the correct government and distinguishes the continuing work.",
+        "Carries the trigger in paragraph 77 into the order sheet and names all three levels identified in that paragraph.",
+        "Records paragraph 81 as the Union's scheduled reporting event, preserving the historical cut-off."
+      ]
+    },
+    {
+      "prompt": "Draft the correction for the director. The contractor proposes announcing a firm annex opening date tomorrow and pausing work on the existing hall until March. Give a separate recommendation on each proposal. Use the Act to distinguish the sites and the service. Specify the missing evidence that could change the advice.",
+      "format": "A director's note of up to 180 words. Open with the two decisions, then support them with pinpoint references and one question for local counsel.",
+      "model": "Hold the firm annex opening announcement. Continue the existing hall's access review and arrange a reachable way to buy tickets now. Paragraph 76 addresses Union rulemaking and carries ongoing accessibility work forward. The scheduled report in paragraph 81 supplies no site clearance. For the annex, section 44 distinguishes plan-stage permission from completion and occupation. We have neither approved plans nor the completion record. For the existing hall, check its use against section 2(w), the requirements and notification relevant to section 45, and any applicable extension. Assess the centre's service under section 46, which has its own trigger and provision for category-specific extensions. Ask counsel which rules, permissions, local authority and dated records govern this annex, hall and ticket service. Reconsider the announcement when the competent authority's records and actual access arrangements have been reviewed.",
+      "criteria": [
+        "Gives separate and actionable decisions on the annex announcement and the existing barrier.",
+        "Uses section 44 for plan and completion or occupation, and section 45 for the existing public building.",
+        "Treats the service-provider issue in section 46 separately and identifies missing rules, notifications or extension evidence.",
+        "Avoids transferring either the Union's rulemaking period or its court reporting date to the client."
+      ]
+    },
+    {
+      "prompt": "Convert your advice into a tracker someone can run tomorrow morning. Late update: the contractor emails an approved plan drawing and a photograph of the annex entrance. The visitor services lead confirms an available desk at a reachable counter. Update the evidence status and tell the director what changes now.",
+      "format": "Four tracker rows, one for the annex file, existing hall, ticket service and court follow-up. Give each a named role, next action, evidence required and review trigger. Close with a two-sentence director update.",
+      "model": "Annex | Facilities manager | authenticate the approved drawing with the issuing authority and check the completed works | verified plan, applicable rules, relevant inspections and completion or occupation record | return to counsel before setting a public opening date (s. 44).\nExisting hall | Estates lead | inspect the visitor route with affected users who wish to participate, document barriers and schedule corrections | access review, responsible owner and dated completion evidence | director reviews unresolved barriers at Friday's meeting (s. 45 and ¶76).\nTicket service | Visitor services lead | staff the reachable desk and tell visitors how to use it | roster, accessible directions and a check that a visitor can obtain a ticket | review after the first shift and investigate any failed visit (s. 46).\nCourt follow-up | Policy counsel | monitor the official docket and rule notifications | dated official order or notified rules, including scope | reopen the file upon a new instrument or order and check the scheduled 7 March return (¶¶76–77, 81).\nDirector update: the drawing helps verify the plan-stage record, while completion clearance and access across the full visitor journey still require evidence. Use the reachable desk now and keep the opening announcement on hold pending the missing checks.",
+      "criteria": [
+        "Updates the plan-stage evidence without treating a photograph as a certificate or a full access assessment.",
+        "Provides an immediate service response with an owner and an observable user-level test.",
+        "Assigns a distinct owner, source of proof and review event for each row.",
+        "Uses a verified new order or notification as a reopening trigger and labels internal review dates as operational choices."
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Enter the number of months that paragraph 76 allows for the Union Government's rulemaking exercise. Use digits.",
+      "answers": ["3", "3 months", "three", "three months"],
+      "hint": "Look for the period attached to the government verb on judgment page 48.",
+      "explanation": "Paragraph 76 gives three months from the judgment for that exercise."
+    },
+    {
+      "prompt": "Which subsection deals specifically with a building's completion certificate or occupation? Enter the section and subsection numbers, e.g. 12(3).",
+      "answers": ["44(2)", "44 (2)", "s. 44(2)", "section 44(2)", "section 44 (2)", "s 44(2)", "§44(2)"],
+      "hint": "Read both parts of the section headed Mandatory observance of accessibility norms on Gazette page 15.",
+      "explanation": "Section 44(2) addresses completion certification and occupation. Section 44(1) addresses permission to build."
+    },
+    {
+      "prompt": "In paragraph 81, what date did the Court set for the Union's compliance report? Enter YYYY-MM-DD.",
+      "answers": ["2025-03-07", "7 March 2025", "07 March 2025", "07/03/2025", "7/3/2025", "March 7 2025", "March 7, 2025"],
+      "hint": "The order on the final signed page fixes a return date.",
+      "explanation": "Paragraph 81 adjourned the proceedings to 7 March 2025 and required the Union to report on that date."
+    }
+  ]
+}
