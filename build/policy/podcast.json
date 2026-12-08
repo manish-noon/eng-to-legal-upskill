@@ -1,0 +1,108 @@
+{
+  "show": "Advising on Public Policy",
+  "album": "Advising on Public Policy",
+  "topic": "policy law and regulatory practice in India: framing a mandate, tracing authority, reading instruments, consultation, implementation and advising a client",
+  "feed_description": "A policy lawyer and an operator work through how public decisions are made, read and answered in India.",
+  "guid_prefix": "advising-public-policy",
+  "listener": "An experienced engineering leader (17-18 years) new to law who wants to do policy law work. Define legal and policy vocabulary naturally.",
+  "hosts": {
+    "Meera": {
+      "voice": "Kore",
+      "role": "senior policy and regulatory lawyer, precise about who has authority, what the text says and what evidence supports advice"
+    },
+    "Arjun": {
+      "voice": "Charon",
+      "role": "operator who runs a business affected by regulation, tests advice against deadlines, cost, evidence and what the team must do on Monday"
+    }
+  },
+  "release_date": "2026-12-08",
+  "pace": "brisk, clear, conversational",
+  "words": "2,800 to 3,200",
+  "extra_rules": "Use only the fictional situations, numbers and public records in the supplied course text; signal when a scenario is fictional. Never suggest lobbying tactics, inducements, bribery or anything improper; frame engagement as lawful, transparent participation. Do not present illustrative outcomes as legal rules. Advice on live matters needs verification of current text by counsel.",
+  "episodes": [
+    {
+      "num": "01",
+      "title": "Frame a client mandate",
+      "sources": [
+        "m01"
+      ]
+    },
+    {
+      "num": "02",
+      "title": "Trace the authority behind a decision",
+      "sources": [
+        "m02"
+      ]
+    },
+    {
+      "num": "03",
+      "title": "Read an instrument across versions",
+      "sources": [
+        "m03"
+      ]
+    },
+    {
+      "num": "04",
+      "title": "Run a policy watch",
+      "sources": [
+        "m04"
+      ]
+    },
+    {
+      "num": "05",
+      "title": "What would happen without the proposal?",
+      "sources": [
+        "m05"
+      ]
+    },
+    {
+      "num": "06",
+      "title": "When does a comparison travel?",
+      "sources": [
+        "m06"
+      ]
+    },
+    {
+      "num": "07",
+      "title": "Who can decide, and who needs to be heard?",
+      "sources": [
+        "m07"
+      ]
+    },
+    {
+      "num": "08",
+      "title": "Write a response the decision maker can use",
+      "sources": [
+        "m08"
+      ]
+    },
+    {
+      "num": "09",
+      "title": "Carry a decision into practice",
+      "sources": [
+        "m09"
+      ]
+    },
+    {
+      "num": "10",
+      "title": "Commission work a policy team can use",
+      "sources": [
+        "m10"
+      ]
+    },
+    {
+      "num": "11",
+      "title": "Write and defend the decision memo",
+      "sources": [
+        "m11"
+      ]
+    },
+    {
+      "num": "12",
+      "title": "Advise a public library board",
+      "sources": [
+        "m12"
+      ]
+    }
+  ]
+}

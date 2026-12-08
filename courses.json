@@ -41,9 +41,10 @@
     "subtitle": "Policy law and regulatory practice in India",
     "description": "Read a public notice, test who it affects, draft a consultation response and defend a decision when the evidence changes.",
     "path": "courses/policy/",
+    "podcast": "courses/policy/podcast.html",
     "status": "live",
     "modules": 12,
-    "hours": "15–20h estimated study and practice",
+    "hours": "15–20h study + 3h 30m audio",
     "cover": "courses/policy/assets/gazette.webp"
   }
 ]
